@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+:root {
+    --white: #fff;
+    --black: #000;
+    --gy-950: rgb(8, 7, 11);
+    --gy-900: rgb(20, 19, 27);
+    --gy-850: rgb(24, 23, 31);
+    --gy-800: rgb(36, 35, 44);
+    --gy-700: rgb(84, 83, 91);
+    --gy-600: rgb(128, 124, 146);
+    --gy-200: rgb(230, 229, 234);
+    --green: rgb(164, 255, 175);
+    --yellow: rgb(248, 205, 101);
+    --orange: rgb(251, 124, 88);
+    --red: rgb(246, 74, 74);
+    --gradient: linear-gradient(to right, rgb(20, 19, 27), rgb(8, 7, 11));
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "JetBrains Mono", monospace;
+    accent-color: var(--gy-200);
+}
