@@ -13,22 +13,79 @@
 </head>
 
 <body>
+  <main>
+    <div class="wrapper">
+      <h4>
+        Password Generator
+      </h4>
+      <div class="container">
+        <div class="pass-container">
+          <div class="pass-display">
+            <h2 class="pass-cont">
+              <input type="text" class="password" name="password" id="password" placeholder="P4$5W0rD!" disabled>
+            </h2>
+            <div class="copy">
+              <img src="./assets/images/icon-copy.svg" alt="copy icon" id="copy" width="17.5" height="20">
+            </div>
+          </div>
+        </div>
+        <div class="control">
+          <div class="length-container">
+            <div class="length-control">
+              <h4>
+                Character Length
+              </h4>
+              <h2 id="legth">0</h2>
+            </div>
+            <input type="range" class="range" name="range" id="range" min="0" max="20" step="1">
+          </div>
+          <div class="options" id="options">
+            <div class="option">
+              <input type="checkbox" name="uppercase" id="uppercase">
+              <label for="uppercase">Include Uppercase Letters</label>
+            </div>
+            <div class="option">
+              <input type="checkbox" name="lowercase" id="lowercase">
+              <label for="lowercase">Include Lowercase Letters</label>
+            </div>
+            <div class="option">
+              <input type="checkbox" name="numbers" id="numbers">
+              <label for="numbers">Include numbers </label>
+            </div>
+            <div class="option">
+              <input type="checkbox" name="symbols" id="symbols">
+              <label for="symbols">Include Symbols </label>
+            </div>
+          </div>
+          <div class="output-control">
+            <div class="str-indicator">
+              <h4>
+                Strength
+              </h4>
+              <div class="str-container">
+                <h3 id="str-ind">
+                  Medium
+                </h3>
+                <div class="str-bars" id="str-bars">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
 
-  Password Generator
-
-  P4$5W0rD!
-
-  Character Length
-
-  Include Uppercase Letters
-  Include Lowercase Letters
-  Include Numbers
-  Include Symbols
-
-  Strength
-
-  Generate
-
+            </div>
+            <button id="btn">
+              <p>
+                Generate
+              </p>
+              <img src="./assets/images/icon-arrow-right.svg" alt="generate con">
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 </body>
 
 </html>

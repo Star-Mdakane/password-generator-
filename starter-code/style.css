@@ -23,7 +23,376 @@
     margin: 0;
 }
 
+input,
+button {
+    appearance: none;
+    font: inherit;
+}
+
+input:focus-visible,
+button:focus-visible {
+    outline: none;
+    border: 3px solid var(--green);
+}
+
+h4 {
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0px;
+}
+
+h3 {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+}
+
+h1 {
+    font-size: 32px;
+    line-height: 42px;
+    letter-spacing: 0px;
+}
+
 body {
     font-family: "JetBrains Mono", monospace;
     accent-color: var(--gy-200);
+    letter-spacing: 0px;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--gradient);
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 350px;
+}
+
+.wrapper {
+    width: 343px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.wrapper h4 {
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--gy-600);
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.pass-container {
+    background-color: var(--gy-700);
+    padding: 16px;
+    width: 100%;
+}
+
+.pass-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.pass-cont {
+    overflow: hidden;
+}
+
+.password {
+    height: 100%;
+    width: 100%;
+    border: none;
+    color: var(--gy-700);
+    background-color: inherit;
+}
+
+.password:hover,
+.copy:hover {
+    cursor: pointer;
+
+}
+
+.copy {
+    margin-left: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.control {
+    background-color: var(--gy-700);
+    padding: 16px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.length-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.length-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.length-control h4 {
+    color: var(--gy-200);
+}
+
+.length-control h2 {
+    color: var(--green);
+}
+
+.range {
+    -webkit-appearance: none;
+    background: var(--gy-850);
+    height: 8px;
+}
+
+.range {
+    -webkit-appearance: none;
+    background: var(--gy-850);
+    height: 8px;
+    background-image: linear-gradient(var(--green), var(--gy-850));
+    background-size: 50% 100%;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 28px;
+    height: 28px;
+    background-color: var(--gy-200);
+    border-radius: 50%;
+    border: 3px solid var(--gy-200);
+}
+
+.range:hover::-webkit-slider-thumb {
+    background-color: var(--black);
+    border-color: var(--green);
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.option label {
+    color: var(--gy-200);
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.option input {
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: transparent;
+}
+
+.option input {
+    appearance: none;
+    font: inherit;
+    color: var(--gy-200);
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--gy-200);
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+
+}
+
+.option input:hover,
+.option input:checked,
+.option input:focus-visible {
+    border: 3px solid var(--green);
+}
+
+.option input::before {
+    content: url('./assets/images/icon-check.svg');
+    width: 17px;
+    height: 17px;
+    transform: scale(0);
+    transition: 200ms transform ease-in-out;
+}
+
+.option input:checked::before {
+    transform: scale(1);
+    background-color: var(--green);
+}
+
+.output-control {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.str-indicator {
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--gy-850);
+}
+
+.str-indicator h4 {
+    color: var(--gy-600);
+    text-transform: uppercase;
+}
+
+.str-container {
+    display: flex;
+    align-self: center;
+    gap: 16px;
+}
+
+.str-container h3 {
+    color: var(--gy-600);
+    text-transform: uppercase;
+}
+
+.str-bars {
+    display: grid;
+    height: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.str-indicator span {
+    width: 10px;
+    height: 100%;
+    border: 2px solid var(--gy-200);
+    height: 28px;
+}
+
+button {
+    background-color: var(--green);
+    padding: 16px 104px;
+    border: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    border: 3px solid var(--green);
+    gap: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+button:focus-visible,
+button:hover {
+    color: var(--green);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+@media(min-width: 600px) {
+    .wrapper {
+        width: 540px;
+        gap: 32px;
+    }
+
+    .wrapper h4 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .container {
+        gap: 24px;
+    }
+
+    .pass-container {
+        padding: 16px 32px;
+    }
+
+    .password {
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .copy img {
+        width: 21px;
+        height: 24px;
+    }
+
+    .control {
+        padding: 24px 32px;
+        gap: 32px;
+    }
+
+    .length-container {
+        gap: 16px;
+    }
+
+    .length-control h4 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .length-control h2 {
+        font-size: 32px;
+        line-height: 32px;
+    }
+
+    .option label {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .output-control {
+        gap: 32px;
+    }
+
+    .str-indicator {
+        padding: 24px 32px;
+
+    }
+
+    .str-indicator h4 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .str-container h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    button {
+        padding: 24px 176px;
+        gap: 16px;
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 700;
+    }
+
 }
