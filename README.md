@@ -34,11 +34,7 @@ Users should be able to:
 
 ![](./screenshot.jpg)
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
+screenshots added to images.
 
 **Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
 
@@ -51,6 +47,10 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 I built my project mobile first.
 Design is straight forward except the slider where I used help, mentioned below.
 Now I am thinking of how I will implement my JS but so far it looks like it mostly relies on the slider.
+Looking at the project, my challenges for JS would be:
+-I need to populate the password input if the generate button is pressed and its disabled should be off when there is a value
+-Change the character length display, number of characters in the display input, the strength along with it's bars when the slider is moved.
+-Include the checked checkboxes characters in the display input.
 
 ### Built with
 
@@ -110,6 +110,6 @@ Use this section to outline areas that you want to continue focusing on in futur
 
 ## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
+Coding Nepal YouTube channel had a similar project.
 
 **Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**

@@ -23,10 +23,17 @@
     margin: 0;
 }
 
+body {
+    font-family: "JetBrains Mono", monospace;
+    accent-color: var(--gy-200);
+    letter-spacing: 0px;
+}
+
 input,
 button {
     appearance: none;
     font: inherit;
+    font-family: "JetBrains Mono", monospace;
 }
 
 input:focus-visible,
@@ -59,11 +66,7 @@ h1 {
     letter-spacing: 0px;
 }
 
-body {
-    font-family: "JetBrains Mono", monospace;
-    accent-color: var(--gy-200);
-    letter-spacing: 0px;
-}
+
 
 main {
     width: 100%;
@@ -175,7 +178,7 @@ main {
     background: var(--gy-850);
     height: 8px;
     background-image: linear-gradient(var(--green), var(--gy-850));
-    background-size: 50% 100%;
+    background-size: 0% 100%;
     background-repeat: no-repeat;
     cursor: pointer;
 }
@@ -314,6 +317,32 @@ button:hover {
     background-color: transparent;
     cursor: pointer;
 }
+
+.str-bars.tWeak span:first-child {
+    background-color: var(--red);
+}
+
+.str-bars.weak span:first-child,
+.str-bars.weak span:nth-of-type(2) {
+    background-color: var(--orange);
+}
+
+.str-bars.medium span:first-child,
+.str-bars.medium span:nth-of-type(2),
+.str-bars.medium span:nth-of-type(3) {
+    background-color: var(--yellow);
+}
+
+.str-bars.strong span:first-child,
+.str-bars.strong span:nth-of-type(2),
+.str-bars.strong span:nth-of-type(3),
+.str-bars.strong span:nth-of-type(4) {
+    background-color: var(--green);
+}
+
+
+
+
 
 @media(min-width: 600px) {
     .wrapper {
